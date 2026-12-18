@@ -4,6 +4,7 @@ permalink: /cv/
 title: Curriculum Vitae
 description: Wei Cui (崔巍) · Associate Professor, Tongji University
 nav: false
+published: false
 ---
 
 ## Research
