@@ -324,6 +324,7 @@ filtered_bibtex_keywords:
     bibtex_show,
     blog,
     code,
+    cui_role,
     dimensions,
     eprint,
     google_scholar_id,
