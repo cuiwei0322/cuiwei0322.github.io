@@ -6,6 +6,11 @@ on:
     - cron: "0 0 * * 3" # Wednesday
     - cron: "0 0 * * 5" # Friday
   workflow_dispatch:
+  push:
+    branches: [master]
+    paths:
+      - ".github/workflows/update-citations.yml"
+      - "bin/update_scholar_citations.py"
 
 jobs:
   update-citations:
@@ -19,15 +24,16 @@ jobs:
           token: ${{ secrets.SuperSecret }}
 
       - name: Set up Python
-        uses: actions/setup-python@v4
+        uses: actions/setup-python@v5
         with:
           python-version: "3.13"
 
       - name: Install dependencies
         run: |
           echo "🔧 Installing dependencies..."
-          python -m pip install --upgrade pip
-          pip install -r requirements.txt
+          # scholarly 1.7.11 imports bibtexparser.bibdatabase (available in 1.x).
+          python -m pip install 'scholarly==1.7.11' 'bibtexparser==1.4.4' 'PyYAML==6.0.3'
+          python -c 'from scholarly import scholarly; from bibtexparser.bibdatabase import BibDatabase'
 
       - name: Save current citations.yml hash
         id: before
@@ -46,20 +52,22 @@ jobs:
         id: run_citation_update
         shell: bash
         run: |
-          set +e
-          echo "🚀 Running citation update script (single attempt)..."
-          start_time=$(date)
-          timeout 90 python bin/update_scholar_citations.py
-          status=$?
-          end_time=$(date)
-          if [ $status -eq 0 ]; then
-            echo "✅ Citation update succeeded (started at $start_time, ended at $end_time)."
-            echo "✅ Citation update succeeded." >> $GITHUB_STEP_SUMMARY
+          echo "Running citation update script..."
+          if timeout 90 python bin/update_scholar_citations.py; then
+            echo "Citation update script completed." >> "$GITHUB_STEP_SUMMARY"
           else
-            echo "❌ Citation update script failed with exit code $status (started at $start_time, ended at $end_time)."
-            echo "❌ Citation update script failed with exit code $status." >> $GITHUB_STEP_SUMMARY
+            status=$?
+            echo "::error::Citation update script failed (exit $status); retaining previous data."
+            echo "Citation update failed (exit $status); previous data retained." >> "$GITHUB_STEP_SUMMARY"
+            exit "$status"
           fi
-          set -e
+          python - <<'PY'
+          import yaml
+          with open("_data/citations.yml", encoding="utf-8") as snapshot:
+              data = yaml.safe_load(snapshot)
+          if not isinstance(data, dict) or not data.get("papers"):
+              raise SystemExit("No citation records found; refusing to publish an empty snapshot.")
+          PY
 
       - name: Save new citations.yml hash
         id: after
