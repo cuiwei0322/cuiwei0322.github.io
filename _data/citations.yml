@@ -1,8 +1,8 @@
 metadata:
-  last_updated: '2026-08-26'
+  last_updated: '2026-12-18'
 papers:
   94YnP_UAAAAJ:-f6ydRqryjwC:
-    citations: 15
+    citations: 16
     title: "Bayesian spectral density approach for identification of bridge section\u2019s flutter derivatives operated in turbulent flow"
     year: '2022'
   94YnP_UAAAAJ:1sJd4Hv_s6UC:
@@ -10,19 +10,19 @@ papers:
     title: State augmentation method for buffeting analysis of structures subjected to non-stationary wind
     year: '2022'
   94YnP_UAAAAJ:35N4QoGY0k4C:
-    citations: 2
+    citations: 3
     title: Aerostatic stability and bifurcation for long-span bridges based on reduced order modeling via singular value decomposition
     year: '2024'
   94YnP_UAAAAJ:3s1wT3WcHBgC:
-    citations: 22
+    citations: 25
     title: Assessment of driving safety and comfort during vortex-induced vibrations in a long-span bridge considering wind-vehicle-bridge interactions
     year: '2025'
   94YnP_UAAAAJ:4DMP91E08xMC:
-    citations: 30
+    citations: 31
     title: Non-Gaussian turbulence induced buffeting responses of long-span bridges
     year: '2021'
   94YnP_UAAAAJ:4JMBOYKVnBMC:
-    citations: 23
+    citations: 25
     title: Bayesian inference based parametric identification of vortex-excited force using on-site measured vibration data on a long-span bridge
     year: '2022'
   94YnP_UAAAAJ:4OULZ7Gr8RgC:
@@ -38,41 +38,41 @@ papers:
     title: A new stochastic formulation for synthetic hurricane simulation over the North Atlantic Ocean
     year: '2019'
   94YnP_UAAAAJ:8k81kl-MbHgC:
-    citations: 58
+    citations: 60
     title: Performance-based wind engineering of tall buildings examining life-cycle downtime and multisource wind damage
     year: '2020'
   94YnP_UAAAAJ:9ZlFYXVOiuMC:
-    citations: 60
+    citations: 61
     title: "Extreme typhoon wind speed mapping for coastal region of China: Geographically weighted regression\u2013based circular subregion algorithm"
     year: '2021'
   94YnP_UAAAAJ:BqipwSGYUEgC:
-    citations: 130
+    citations: 147
     title: 'A generalized van der Pol nonlinear model of vortex-induced vibrations of bridge decks with multistability: W. Cui et al.'
     year: '2024'
   94YnP_UAAAAJ:HDshCWvjkbEC:
-    citations: 15
+    citations: 16
     title: Optimization of long-span suspension bridge erection procedure considering flutter risk in mixed extreme wind events
     year: '2022'
   94YnP_UAAAAJ:HoB7MX3m0LUC:
-    citations: 14
+    citations: 21
     title: Buffeting performance of long-span bridges with different span affected by parametric typhoon wind
     year: '2024'
   94YnP_UAAAAJ:IjCSPb-OGe4C:
-    citations: 92
+    citations: 93
     title: Simulation and analysis of intervention costs due to wind-induced damage on tall buildings
     year: '2015'
   94YnP_UAAAAJ:JV2RwH3_ST0C:
-    citations: 34
+    citations: 37
     title: Multimode damping optimization of a long-span suspension bridge with damped outriggers for suppressing vortex-induced vibrations
     year: '2023'
   94YnP_UAAAAJ:J_g5lzvAfSwC:
-    citations: 14
+    citations: 16
     title: The reproduction of 2-D non-synoptic wind field in an actively controlled wind tunnel
     year: '2024'
   94YnP_UAAAAJ:L8Ckcad2t8MC:
-    citations: 19
+    citations: 21
     title: Generating unconventional wind flow in an actively controlled multi-fan wind tunnel
-    year: '2022'
+    year: '2021'
   94YnP_UAAAAJ:LkGwnXOMwfcC:
     citations: 6
     title: New GPU computing algorithm for wind load uncertainty analysis on high-rise systems
@@ -82,11 +82,11 @@ papers:
     title: Field measurements of wind microclimate at the vehicle level on a bridge deck under typical canyon terrain
     year: '2023'
   94YnP_UAAAAJ:MXK_kJrjxJIC:
-    citations: 77
+    citations: 80
     title: Measurement, modeling and simulation of wind turbulence in typhoon outer region
     year: '2019'
   94YnP_UAAAAJ:NMxIlDl6LWMC:
-    citations: 53
+    citations: 54
     title: "Examination of occurrence probability of vortex-induced vibration of long-span bridge decks by Fokker\u2013Planck\u2013Kolmogorov equation"
     year: '2023'
   94YnP_UAAAAJ:NaGl4SEjCO4C:
@@ -94,35 +94,43 @@ papers:
     title: State augmentation method for non-stationary/non-Gaussian vibrations of multi degree-of-freedom linear systems
     year: '2024'
   94YnP_UAAAAJ:NhqRSupF_l8C:
-    citations: 0
+    citations: 1
     title: One-shot learning for the complex dynamical behaviors of weakly nonlinear forced oscillators
-    year: '2026'
+    year: '2027'
   94YnP_UAAAAJ:O3NaXMp0MMsC:
     citations: 16
     title: Instantaneous power balance algorithm for flutter critical wind speed prediction of bridge girders
     year: '2024'
+  94YnP_UAAAAJ:OU6Ihb5iCvQC:
+    citations: 0
+    title: Modeling spanwise synchronization dynamics during vortex-induced vibration using a three-dimensional wake oscillator model
+    year: '2027'
   94YnP_UAAAAJ:P5F9QuxV20EC:
     citations: 0
     title: State augmentation method for non-stationary vibrations of long-span bridges with multi-degree of freedom
     year: '2023'
   94YnP_UAAAAJ:R3hNpaxXUhUC:
-    citations: 25
+    citations: 26
     title: Aerodynamics and aeroelastic performance of a rigid-frame bridge with a bluff body girder subjected to short-rise-time gusts
     year: '2022'
   94YnP_UAAAAJ:RGFaLdJalmkC:
-    citations: 13
+    citations: 16
     title: 'Flutter control optimization for a 5000 m suspension bridge with active aerodynamic flaps: a CFD-enabled strategy'
     year: '2024'
+  94YnP_UAAAAJ:SP6oXDckpogC:
+    citations: 0
+    title: Numerical Analysis of Forced Excitation and Determination of Boundary Parameters for Long-Span Bridges
+    year: '2026'
   94YnP_UAAAAJ:Se3iqnhoufwC:
     citations: 30
     title: 'A fully-coupled generalized model for multi-directional wind loads on tall buildings: A development of the quasi-steady theory'
     year: '2018'
   94YnP_UAAAAJ:SeFeTyx0c_EC:
-    citations: 12
+    citations: 16
     title: Comparison of probabilistic multivariate wind environment between typhoon and synoptic climate and its propagation in buffeting response for a long-span bridge
     year: '2025'
   94YnP_UAAAAJ:TFP_iSt0sucC:
-    citations: 19
+    citations: 22
     title: Data-based autonomously discovering method for nonlinear aerodynamic force of quasi-flat plate
     year: '2023'
   94YnP_UAAAAJ:ULOm3_A8WrAC:
@@ -130,31 +138,35 @@ papers:
     title: Optimal structural design searching algorithm for cooling towers based on typical adverse wind load patterns
     year: '2020'
   94YnP_UAAAAJ:UebtZRa9Y70C:
-    citations: 82
+    citations: 85
     title: A unified framework for performance-based wind engineering of tall buildings in hurricane-prone regions based on lifetime intervention-cost estimation
     year: '2018'
+  94YnP_UAAAAJ:XiSMed-E-HIC:
+    citations: 0
+    title: Load-independent optimization of mooring layout for submerged floating tunnels based on dynamic self-stabilizing index
+    year: '2027'
   94YnP_UAAAAJ:YFjsv_pBGBYC:
-    citations: 55
+    citations: 58
     title: Wind-induced buffeting vibration of long-span bridge considering geometric and aerodynamic nonlinearity based on reduced-order modeling
     year: '2023'
   94YnP_UAAAAJ:YOwf2qJgpHMC:
-    citations: 28
+    citations: 29
     title: A novel forced motion apparatus with potential applications in structural engineering
     year: '2020'
   94YnP_UAAAAJ:ZHo1McVdvXMC:
-    citations: 8
+    citations: 12
     title: Nonlinear flutter critical state prediction for a bridge girder based on instantaneous power balance principle
     year: '2025'
   94YnP_UAAAAJ:ZeXyd9-uunAC:
-    citations: 171
+    citations: 190
     title: A fast on-site measure-analyze-suppress response to control vortex-induced-vibration of a long-span bridge
     year: '2022'
   94YnP_UAAAAJ:_FxGoFyzp5QC:
-    citations: 104
+    citations: 106
     title: Exploring hurricane wind speed along US Atlantic coast in warming climate and effects on predictions of structural damage and intervention costs
     year: '2016'
   94YnP_UAAAAJ:_Qo2XoVZTnwC:
-    citations: 17
+    citations: 21
     title: Improved state augmentation method for buffeting analysis of structures subjected to non-stationary wind
     year: '2022'
   94YnP_UAAAAJ:_xSYboBqXhAC:
@@ -162,11 +174,11 @@ papers:
     title: Using forced-motion tests to predict nonlinear flutter responses of sectional bridge model via complexification-averaging method
     year: '2026'
   94YnP_UAAAAJ:a0OBvERweLwC:
-    citations: 5
+    citations: 8
     title: "Nonlinear aerodynamic effects of a 5: 1 rectangular section in bending\u2013torsional coupled flutter"
     year: '2025'
   94YnP_UAAAAJ:abG-DnoFyZgC:
-    citations: 2
+    citations: 4
     title: Encoding cumulation to learn perturbative nonlinear oscillatory dynamics
     year: '2026'
   94YnP_UAAAAJ:aqlVkmm33-oC:
@@ -178,7 +190,7 @@ papers:
     title: Experiments and Analytical Study of Multi-modal Vortex-Induced Vibrations of Bridges
     year: '2026'
   94YnP_UAAAAJ:bEWYMUwI8FkC:
-    citations: 5
+    citations: 6
     title: Finite element based study on aerostatic post-buckling and multi-stability of long-span bridges
     year: '2024'
   94YnP_UAAAAJ:bFI3QPDXJZMC:
@@ -186,7 +198,7 @@ papers:
     title: "Energy-driven mechanism of a flat box girder in bending\u2013torsional coupled flutter"
     year: '2026'
   94YnP_UAAAAJ:dfsIfKJdRG4C:
-    citations: 8
+    citations: 9
     title: Nonstationary characteristics of short-rise-time gusts in a high-altitude deep-cut canyon
     year: '2025'
   94YnP_UAAAAJ:e5wmG9Sq2KIC:
@@ -194,15 +206,15 @@ papers:
     title: "Life-cycle assessment of long-span bridge\u2019s wind resistant performance considering multisource time-variant effects and uncertainties"
     year: '2022'
   94YnP_UAAAAJ:f2IySw72cVMC:
-    citations: 3
+    citations: 5
     title: Efficient identification of flutter derivatives of bridge girders at multiple reduced wind speeds based on the Bayesian spectral density approach
     year: '2026'
   94YnP_UAAAAJ:fPk4N6BV_jEC:
-    citations: 14
+    citations: 21
     title: 'Pressure and flow patterns during multiple-order vertical vortex-induced vibrations of a 6: 1 rectangular cylinder'
     year: '2025'
   94YnP_UAAAAJ:hMod-77fHWUC:
-    citations: 7
+    citations: 9
     title: State augmentation method for buffeting responses of wind-sensitive structures in wind environments with large turbulence intensity
     year: '2023'
   94YnP_UAAAAJ:hqOjcs7Dif8C:
@@ -210,31 +222,35 @@ papers:
     title: Wind-resistant design and safety evaluation of cooling towers by reinforcement area criterion
     year: '2019'
   94YnP_UAAAAJ:iH-uZ7U-co4C:
-    citations: 19
+    citations: 24
     title: Extreme wind speed prediction in mountainous area with mixed wind climates
     year: '2023'
   94YnP_UAAAAJ:j3f4tGmQtD8C:
-    citations: 26
+    citations: 33
     title: Profiles of mean wind and turbulence intensity during strong typhoon landfall
     year: '2022'
   94YnP_UAAAAJ:lSLTfruPkqcC:
-    citations: 9
+    citations: 10
     title: Life-cycle assessment for flutter probability of a long-span suspension bridge based on operational monitoring data
     year: '2024'
   94YnP_UAAAAJ:mB3voiENLucC:
-    citations: 36
+    citations: 40
     title: Non-Gaussian turbulence induced buffeting responses of long-span bridges based on state augmentation method
     year: '2022'
   94YnP_UAAAAJ:mVmsd5A6BfQC:
-    citations: 37
+    citations: 39
     title: Probabilistic flutter analysis of a long-span bridge in typhoon-prone regions considering climate change and structural deterioration
     year: '2021'
   94YnP_UAAAAJ:maZDTaKrznsC:
-    citations: 19
+    citations: 22
     title: "Multiscale Time Series Decomposition for Structural Dynamic Properties: Long\u2010Term Trend and Ambient Interference"
     year: '2023'
+  94YnP_UAAAAJ:p2g8aNsByqUC:
+    citations: 0
+    title: "A state-of-the-art review on wind\u2011induced vibration mitigation of bridges using passive mechanical control strategies"
+    year: '2027'
   94YnP_UAAAAJ:pqnbT2bcN3wC:
-    citations: 45
+    citations: 53
     title: State-of-the-art review on typhoon wind environments and their effects on long-span bridges
     year: '2024'
   94YnP_UAAAAJ:qxL8FJ1GzNcC:
@@ -242,19 +258,27 @@ papers:
     title: Bayesian optimization of typhoon full-track simulation on the Northwestern Pacific segmented by QuadTree decomposition
     year: '2021'
   94YnP_UAAAAJ:r0BpntZqJG4C:
-    citations: 58
+    citations: 62
     title: Vibration mitigation of long-span bridges with damped outriggers
     year: '2022'
   94YnP_UAAAAJ:rO6llkc54NcC:
-    citations: 12
+    citations: 15
     title: 'Mode competition of the vortex-induced vibration for the long-span bridges with the closely-spaced multi-modes: W. Cui et al.'
     year: '2025'
   94YnP_UAAAAJ:roLk4NBRz8UC:
-    citations: 46
+    citations: 47
     title: Examination of experimental variability in HFFB testing of a tall building under multi-directional winds
     year: '2017'
+  94YnP_UAAAAJ:u9iWguZQMMsC:
+    citations: 0
+    title: Mode competition in multimode flutter of a triple-tower suspension bridge
+    year: '2026'
+  94YnP_UAAAAJ:uWQEDVKXjbEC:
+    citations: 0
+    title: "Buffeting Forecasting for a Long\u2010Span Bridge Using Meteorological and on\u2010Site Monitoring Data Based on Seq2Seq LSTM"
+    year: '2026'
   94YnP_UAAAAJ:u_35RYKgDlwC:
-    citations: 7
+    citations: 8
     title: State augmentation method for multimode nonstationary vibrations of long-span bridges under extreme winds
     year: '2025'
   94YnP_UAAAAJ:ufrVoPGSRksC:
@@ -262,14 +286,14 @@ papers:
     title: Physics-based method for the removal of spurious resonant frequencies in high-frequency force balance tests
     year: '2016'
   94YnP_UAAAAJ:xtRiw3GOFMkC:
-    citations: 2
+    citations: 5
     title: A wind-current flume study of scour and remediation effects on dynamics of monopile offshore wind turbines during operation and typhoon-induced shutdown
     year: '2026'
   94YnP_UAAAAJ:yD5IFk8b50cC:
-    citations: 6
+    citations: 11
     title: Characteristic analysis of occurrence probability for vortex-induced vibration of long-span bridge based on health monitoring system
-    year: '2025'
+    year: '2026'
   94YnP_UAAAAJ:zA6iFVUQeVQC:
-    citations: 12
+    citations: 15
     title: 'Vortex-induced vibration control of 5: 1 rectangular cylinder with an attached active splitter plate based on open-loop control method'
     year: '2025'
