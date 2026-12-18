@@ -35,6 +35,7 @@ latest_posts:
 I am an Associate Professor at Department of Bridge Engineering, Tongji University. My research field is wind engineering, e.g., wind and structure interaction, wind-induced vibration and structural reliability affected by strong winds
 
 #### `研究方向`
+
 #### `Research interests`
 
 - 非线性风致振动 <br />
@@ -53,6 +54,7 @@ I am an Associate Professor at Department of Bridge Engineering, Tongji Universi
   Wind Tunnel techniques
 
 #### `工作经历`
+
 #### `Professional experience`
 
 - 2026.01-Now,&emsp;&ensp;&thinsp; 副教授/Associate Professor, 同济大学/Tongji University <br />
@@ -61,16 +63,18 @@ I am an Associate Professor at Department of Bridge Engineering, Tongji Universi
 - 2017.05-2018.07, Project Engineer, BMT Fluid Mechanics, New York, USA
 
 #### `教育经历`
+
 #### `Education`
 
-- 东北大学，美国，2012/08-2017/05，土木工程，工学博士  <br />
-  PhD major in Civil Engineering, Northeastern University, 2012/08-2017/05  <br />
-- 同济大学，中国，2009/09-2012/03，结构工程，工学硕士  <br />
-  Master of Science major in Structural Engineering, Tongji University, 2009/09-2012/03  <br />
-- 同济大学，中国，2005/09-2009/07，土木工程，工学学士  <br />
-  Bachelor of Science major in Civil Engineering, Tongji University, 2005/09-2009/07  <br />
+- 东北大学，美国，2012/08-2017/05，土木工程，工学博士 <br />
+  PhD major in Civil Engineering, Northeastern University, 2012/08-2017/05 <br />
+- 同济大学，中国，2009/09-2012/03，结构工程，工学硕士 <br />
+  Master of Science major in Structural Engineering, Tongji University, 2009/09-2012/03 <br />
+- 同济大学，中国，2005/09-2009/07，土木工程，工学学士 <br />
+  Bachelor of Science major in Civil Engineering, Tongji University, 2005/09-2009/07 <br />
 
 #### `我的研究合作学者包括`
+
 #### `I have been closely working with`
 
 - Prof. [Lin Zhao](http://faculty-civileng.tongji.edu.cn/zhaolin), Tongji University, China <br />

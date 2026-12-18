@@ -4,44 +4,52 @@ on:
   workflow_run:
     workflows: [Deploy site]
     types: [completed]
+    branches: [master, main]
+
+permissions:
+  contents: read
 
 jobs:
   check-links-on-site:
-    # https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows#running-a-workflow-based-on-the-conclusion-of-another-workflow
-    if: ${{ github.event.workflow_run.conclusion == 'success' }}
-    # available images: https://github.com/actions/runner-images#available-images
-    runs-on: ubuntu-latest
+    if: ${{ github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event != 'pull_request' && github.event.workflow_run.head_repository.full_name == github.repository }}
+    runs-on: ubuntu-24.04
     steps:
-      - name: Checkout 🛎️
+      - name: Checkout deployed revision 🛎️
         uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.workflow_run.head_sha }}
+          persist-credentials: false
       - name: Setup Ruby
         uses: ruby/setup-ruby@v1
         with:
-          ruby-version: "3.2.2"
+          ruby-version: "3.3.5"
           bundler-cache: true
+      - name: Setup Python 🐍
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
       - name: Update _config.yml ⚙️
         uses: fjogeleit/yaml-update-action@main
         with:
           commitChange: false
           valueFile: "_config.yml"
-          changes: |
-            {
-              "giscus.repo": "${{ github.repository }}",
-              "baseurl": ""
-            }
-      - name: Install and Build 🔧
+          propertyPath: "giscus.repo"
+          value: ${{ github.repository }}
+      - name: Install and build 🔧
         run: |
           sudo apt-get update && sudo apt-get install -y imagemagick
-          pip3 install --upgrade jupyter
-          export JEKYLL_ENV=production
-          bundle exec jekyll build
-      - name: Purge unused CSS 🧹
-        run: |
-          npm install -g purgecss
-          purgecss -c purgecss.config.js
-      - name: Link Checker 🔗
-        uses: lycheeverse/lychee-action@v2.0.2
+          pip3 install --upgrade nbconvert
+          JEKYLL_ENV=production bundle exec jekyll build
+          test -s _site/index.html
+      - name: Check local links 🔗
+        uses: lycheeverse/lychee-action@v2.9.0
         with:
+          lycheeVersion: v0.24.2
           fail: true
-          # only check local links
-          args: --offline --remap '_site(/?.*)/assets/(.*) _site/assets/$2' --verbose --no-progress '_site/**/*.html'
+          # Resolve both root-relative and canonical same-site links against the build.
+          args: >-
+            --offline --no-progress
+            --root-dir '${{ github.workspace }}/_site'
+            --remap '^https?://(www\.)?cuiwei4wind\.com/ file://${{ github.workspace }}/_site/'
+            '_site/**/*.html'

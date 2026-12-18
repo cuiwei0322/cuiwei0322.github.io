@@ -51,4 +51,3 @@ profiles:
   - align: right
     content: graduated.md
 ---
-
