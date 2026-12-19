@@ -7,7 +7,7 @@ This preview migrates this site's bundled al-folio layout/runtime to the [al-fol
 - The custom domain, homepage, profile and student pages, BibTeX and citation snapshot, PDFs, images, and content collections are retained. The standalone CV is still unpublished and the homepage continues to offer the existing English résumé PDF.
 - The publications query continues to select only `@article[cui_role]`; the current output has 54 records. The Scholar badges still use the site's last saved Google Scholar data.
 - The existing citation-update workflow and Python script are retained, not replaced by the upstream workflow. The upstream v1.2 updater still uses the same Google Scholar script and 90-second timeout; updating the theme does not solve upstream availability.
-- Old copies of gem-owned layouts, includes, Sass, plugins, and runtime assets have been removed. The temporary upstream Bootstrap compatibility layer is enabled for existing page markup. Audit the markup before upgrading past the compatibility window.
+- Old copies of gem-owned layouts, includes, Sass, plugins, and runtime assets have been removed. The temporary Bootstrap compatibility plugin is disabled. The core styles handle the current markup and keep the desktop navigation visible.
 
 ## Validation
 
