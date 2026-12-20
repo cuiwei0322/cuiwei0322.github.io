@@ -49,5 +49,13 @@ profiles:
       <p>风工程馆202</p>
       <p>202 Wind Engineering Building</p>
   - align: right
+    image: xianjiening.jpg
+    content: xianjiening.md
+    image_circular: false
+  - align: left
+    image: xuzuo.jpg
+    content: xuzuo.md
+    image_circular: false
+  - align: right
     content: graduated.md
 ---
