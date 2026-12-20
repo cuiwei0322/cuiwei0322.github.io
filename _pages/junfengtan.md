@@ -29,10 +29,7 @@ I am a PhD student in the Department of Bridge Engineering, College of Civil Eng
 1. **Tan, J.**, Chu, X., Cui, W., and Zhao, L. (2024). [Life-cycle assessment for flutter probability of a long-span suspension bridge based on operational monitoring data](https://doi.org/10.1016/j.iintel.2024.100108). _Journal of Infrastructure Intelligence and Resilience_, 3(3), 100108.
 2. Cui, W., **Tan, J.**, Zhao, L., and Ge, Y. (2024). [Aerostatic stability and bifurcation for long-span bridges based on reduced order modeling via singular value decomposition](https://doi.org/10.1061/JBENF2.BEENG-6427). _Journal of Bridge Engineering_, 29(10), 04024076.
 3. 崔巍，**谭俊峰**，柴小鹏，张连振，华旭刚，赵林（2026）。[大跨桥梁惯容调频原位激振装置及阻尼比识别技术与应用](https://link.cnki.net/urlid/32.1178.N.20261124.1731.002)。《东南大学学报（自然科学版）》，网络首发，1–15。
-
-### 出版信息待核实 / Publication Details Pending
-
-- **Tan, J.**, Dai, X., Sun, W., Cui, W., Song, S., and Zhao, L. (2026). Wind pressure characteristics and prediction of parallel twin box girders under full-scale turbulence flow fields. _Journal of Bridge Engineering_.
+4. **Tan, J.**, Dai, X., Sun, W., Cui, W., Song, S., and Zhao, L. (2026). Wind pressure characteristics and prediction of parallel twin box girders under full-scale turbulence flow fields. Journal of Bridge Engineering (Accepted)
 
 ### 在投论文 / Submitted Manuscripts
 
