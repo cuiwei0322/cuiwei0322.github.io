@@ -30,15 +30,17 @@ I am an PhD Student at Department of Bridge Engineering, Tongji University. Now,
 
 #### `Publications`
 
-1. Ma, T., Rosafalco, L., Cui, W., Zhao, L., & Frangi, A. (2027). [One-shot learning for the complex dynamical behaviors of weakly nonlinear forced oscillators](https://doi.org/10.1016/j.cma.2026.119332). *Computer Methods in Applied Mechanics and Engineering*, 463 (Part A), 119332.
-2. Ma, T., Gao, T.-T., Cui, W., Frangi, A., Yan, G., & Zhao, L. (2026). [Encoding Cumulation to Learn Perturbative Nonlinear Oscillatory Dynamics](https://doi.org/10.1002/advs.202519707). *Advanced Science*, e19707.
-3. 马腾，陈炳耀，崔巍，陈焕勇，宋神友，赵林（2025）。[大跨悬索桥基于混合气候颤振风险的主梁架设施工流程优化](https://doi.org/10.16511/j.cnki.qhdxxb.2025.26.012)。《清华大学学报（自然科学版）》，65(7)，1284–1290。
-4. Cui, W., Ma, T., & Caracoglia, L. (2020). Time-cost ‘‘trade-off’’analysis for wind-induced inhabitability of tall buildings equipped with tuned mass dampers. Journal of Wind Engineering and Industrial Aerodynamics, 207, 104394.
-5. Cui, W., Ma, T., Zhao, L., & Ge, Y. (2021). Data-based windstorm type identification algorithm and extreme wind speed prediction. Journal of Structural Engineering, 147(5), 04021053.
-6. Ma, T., Cui, W., Zhao, L., Yang, Y., & Ge, Y. (2022). Optimization of long-span suspension bridge erection procedure considering flutter risk in mixed extreme wind events. Journal of Wind Engineering and Industrial Aerodynamics, 222, 104889.
-7. Ma, T., Cui, W., Zhao, L., Yejun, D., Genshen, F., & Ge, Y. (2023). Extreme wind speed prediction in mountainous area with mixed wind climates. Stochastic Environmental Research and Risk Assessment, 37(3), 1163-1181.
-8. Zhao, L., Ma, T., Cui, W., & Ge, Y. (2023). Finite element based study on aerostatic post-buckling and multi-stability of long-span bridges. Structure and Infrastructure Engineering, 1-15.
-9. Ma, T., Cui, W., Gao, T., Liu, S., Zhao, L., & Ge, Y. (2023). Data-based autonomously discovering method for nonlinear aerodynamic force of quasi-flat plate. Physics of Fluids, 35(2).
+1. Ma, T., Rosafalco, L., Cui, W., Zhao, L., & Frangi, A. (2027). [One-shot learning for the complex dynamical behaviors of weakly nonlinear forced oscillators](https://doi.org/10.1016/j.cma.2026.119332). _Computer Methods in Applied Mechanics and Engineering_, 463 (Part A), 119332.
+2. Ma, T., Gao, T.-T., Cui, W., Frangi, A., Yan, G., & Zhao, L. (2026). [Encoding Cumulation to Learn Perturbative Nonlinear Oscillatory Dynamics](https://doi.org/10.1002/advs.202519707). _Advanced Science_, 13(25), e19707.
+3. Xie, R., Zhao, L., Xu, K., Han, T., & Ma, T. (2026). [Design Strategy of Nonlinear Energy Sink Inerter for Vortex-Induced Vibration Mitigation of Long-Span Bridges](https://doi.org/10.1061/JSENDH.STENG-15539). _Journal of Structural Engineering_, 152(5), 04026032.
+4. Nastro, A., Zini, M., Belardinelli, P., Clementi, F., Russo, P., Bastianelli, L., Rosafalco, L., Ma, T., Frangi, A., & Ferrari, M. (2026). [Experimental Characterization of a Nonlinear Electrostatic-Capacitive MEMS Resonator Featuring 1:2 Internal Resonance](https://doi.org/10.1109/LSENS.2026.3715869). _IEEE Sensors Letters_, 10(9), 2504604.
+5. 马腾，陈炳耀，崔巍，陈焕勇，宋神友，赵林（2025）。[大跨悬索桥基于混合气候颤振风险的主梁架设施工流程优化](https://doi.org/10.16511/j.cnki.qhdxxb.2025.26.012)。《清华大学学报（自然科学版）》，65(7)，1284–1290。
+6. Cui, W., Ma, T., & Caracoglia, L. (2020). Time-cost ‘‘trade-off’’analysis for wind-induced inhabitability of tall buildings equipped with tuned mass dampers. Journal of Wind Engineering and Industrial Aerodynamics, 207, 104394.
+7. Cui, W., Ma, T., Zhao, L., & Ge, Y. (2021). Data-based windstorm type identification algorithm and extreme wind speed prediction. Journal of Structural Engineering, 147(5), 04021053.
+8. Ma, T., Cui, W., Zhao, L., Yang, Y., & Ge, Y. (2022). Optimization of long-span suspension bridge erection procedure considering flutter risk in mixed extreme wind events. Journal of Wind Engineering and Industrial Aerodynamics, 222, 104889.
+9. Ma, T., Cui, W., Zhao, L., Yejun, D., Genshen, F., & Ge, Y. (2023). Extreme wind speed prediction in mountainous area with mixed wind climates. Stochastic Environmental Research and Risk Assessment, 37(3), 1163-1181.
+10. Zhao, L., Ma, T., Cui, W., & Ge, Y. (2023). Finite element based study on aerostatic post-buckling and multi-stability of long-span bridges. Structure and Infrastructure Engineering, 1-15.
+11. Ma, T., Cui, W., Gao, T., Liu, S., Zhao, L., & Ge, Y. (2023). Data-based autonomously discovering method for nonlinear aerodynamic force of quasi-flat plate. Physics of Fluids, 35(2).
 
 #### `奖励荣誉`
 
