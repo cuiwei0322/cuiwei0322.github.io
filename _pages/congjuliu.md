@@ -28,4 +28,4 @@ I am a Ph.D. Student from the Department of Bridge Engineering, Tongji Universit
 
 #### `Publications`
 
-1. 赵林, 刘丛菊\*, 葛耀君. 桥梁结构涡激共振的敏感性[J]. 空气动力学学报,2020,38(04):694-704.
+1. 赵林, 刘丛菊\*, 葛耀君. [桥梁结构涡激共振的敏感性](https://doi.org/10.7638/kqdlxxb-2020.0105)。《空气动力学学报》，2020，38(4)，694–704。
