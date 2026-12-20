@@ -32,9 +32,11 @@ I am an PhD Student at Department of Bridge Engineering, Tongji University. My P
 
 ##### `Publications`
 
-1. Liu, P., Zhao, L., Fang, G., & Ge, Y. (2021). Explicit polynomial regression models of wind characteristics and structural effects on a long‐span bridge utilizing onsite monitoring data. Structural Control and Health Monitoring, 28(5), e2705.
-2. Liu, P., Chu, X., Cui, W., Zhao, L., & Ge, Y. (2022). Bayesian inference based parametric identification of vortex-excited force using on-site measured vibration data on a long-span bridge. Engineering Structures, 266, 114597.
-3. Liu, P., Cui, W., & Zhao, L. (2025). Comparison of probabilistic multivariate wind environment between typhoon and synoptic climate and its propagation in buffeting response for a long-span bridge. Reliability Engineering & System Safety, 256, 110702.
+1. Liu, P., Cui, W., & Zhao, L. (2026). [Buffeting Forecasting for a Long-Span Bridge Using Meteorological and on-Site Monitoring Data Based on Seq2Seq LSTM](https://doi.org/10.1155/stc/7014618). *Structural Control and Health Monitoring*, 7014618.
+2. Liu, P., Cui, W., & Zhao, L. (2025). Comparison of probabilistic multivariate wind environment between typhoon and synoptic climate and its propagation in buffeting response for a long-span bridge. Reliability Engineering & System Safety, 256, 110702.
+3. 赵林，刘鹏，崔巍（2025）。[1∶5矩形断面速度场降阶动力学模态智能预测模型](https://doi.org/10.7638/kqdlxxb-2025.0031)。《空气动力学学报》，43(5)，124–133。
+4. Liu, P., Zhao, L., Fang, G., & Ge, Y. (2021). Explicit polynomial regression models of wind characteristics and structural effects on a long‐span bridge utilizing onsite monitoring data. Structural Control and Health Monitoring, 28(5), e2705.
+5. Liu, P., Chu, X., Cui, W., Zhao, L., & Ge, Y. (2022). Bayesian inference based parametric identification of vortex-excited force using on-site measured vibration data on a long-span bridge. Engineering Structures, 266, 114597.
 
 ##### 毕业去向/After Graduation
 
@@ -50,10 +52,12 @@ I am an PhD Student at Department of Bridge Engineering, Tongji University. My P
   2. 结构可靠度 <br />
      Structural reliability
 - 期刊发表/Publications
-  1. Chu, X., Cui, W., Liu, P., Zhao, L., & Ge, Y. (2022). Bayesian spectral density approach for identification of bridge section’s flutter derivatives operated in turbulent flow. Mechanical Systems and Signal Processing, 170, 108782.
-  2. Chu, X., Cui, W., Zhao, L., Cao, S., & Ge, Y. (2021). Probabilistic flutter analysis of a long-span bridge in typhoon-prone regions considering climate change and structural deterioration. Journal of Wind Engineering and Industrial Aerodynamics, 215, 104701.
-  3. Chu, X., Cui, W., Zhao, L., & Ge, Y. (2022). Life-Cycle Assessment of Long-Span Bridge’s Wind Resistant Performance Considering Multisource Time-Variant Effects and Uncertainties. Journal of Structural Engineering, 148(8), 04022092.
-  4. Chu, X., Cui, W., Xu, S., Zhao, L., Guan, H. & Ge, Y. (2023). Multi-scale time-series decomposition for structural dynamic properties: long-term trend and ambient interference. Structural control and Health Monitoring.
+  1. 葛耀君，初晓雷，赵林，崔巍，卫苗苗，方根深（2026）。[气候变化对大跨度悬索桥台风颤振可靠性的影响研究](https://doi.org/10.6052/j.issn.1000-4750.2023.12.0910)。《工程力学》，43(8)，1–10。
+  2. Tan, J., Chu, X., Cui, W., & Zhao, L. (2024). [Life-cycle assessment for flutter probability of a long-span suspension bridge based on operational monitoring data](https://doi.org/10.1016/j.iintel.2024.100108). *Journal of Infrastructure Intelligence and Resilience*, 3(3), 100108.
+  3. Chu, X., Cui, W., Liu, P., Zhao, L., & Ge, Y. (2022). Bayesian spectral density approach for identification of bridge section’s flutter derivatives operated in turbulent flow. Mechanical Systems and Signal Processing, 170, 108782.
+  4. Chu, X., Cui, W., Zhao, L., Cao, S., & Ge, Y. (2021). Probabilistic flutter analysis of a long-span bridge in typhoon-prone regions considering climate change and structural deterioration. Journal of Wind Engineering and Industrial Aerodynamics, 215, 104701.
+  5. Chu, X., Cui, W., Zhao, L., & Ge, Y. (2022). Life-Cycle Assessment of Long-Span Bridge’s Wind Resistant Performance Considering Multisource Time-Variant Effects and Uncertainties. Journal of Structural Engineering, 148(8), 04022092.
+  6. Chu, X., Cui, W., Xu, S., Zhao, L., Guan, H. & Ge, Y. (2023). Multi-scale time-series decomposition for structural dynamic properties: long-term trend and ambient interference. Structural control and Health Monitoring.
 - 奖励荣誉/Awards
   - 国家奖学金
   - 同济大学优秀学生
