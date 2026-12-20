@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-12-18'
+  last_updated: '2026-12-20'
 papers:
   94YnP_UAAAAJ:-f6ydRqryjwC:
     citations: 16
@@ -150,7 +150,7 @@ papers:
     title: Wind-induced buffeting vibration of long-span bridge considering geometric and aerodynamic nonlinearity based on reduced-order modeling
     year: '2023'
   94YnP_UAAAAJ:YOwf2qJgpHMC:
-    citations: 29
+    citations: 30
     title: A novel forced motion apparatus with potential applications in structural engineering
     year: '2020'
   94YnP_UAAAAJ:ZHo1McVdvXMC:
@@ -166,7 +166,7 @@ papers:
     title: Exploring hurricane wind speed along US Atlantic coast in warming climate and effects on predictions of structural damage and intervention costs
     year: '2016'
   94YnP_UAAAAJ:_Qo2XoVZTnwC:
-    citations: 21
+    citations: 22
     title: Improved state augmentation method for buffeting analysis of structures subjected to non-stationary wind
     year: '2022'
   94YnP_UAAAAJ:_xSYboBqXhAC:
@@ -222,7 +222,7 @@ papers:
     title: Wind-resistant design and safety evaluation of cooling towers by reinforcement area criterion
     year: '2019'
   94YnP_UAAAAJ:iH-uZ7U-co4C:
-    citations: 24
+    citations: 25
     title: Extreme wind speed prediction in mountainous area with mixed wind climates
     year: '2023'
   94YnP_UAAAAJ:j3f4tGmQtD8C:
@@ -234,7 +234,7 @@ papers:
     title: Life-cycle assessment for flutter probability of a long-span suspension bridge based on operational monitoring data
     year: '2024'
   94YnP_UAAAAJ:mB3voiENLucC:
-    citations: 40
+    citations: 41
     title: Non-Gaussian turbulence induced buffeting responses of long-span bridges based on state augmentation method
     year: '2022'
   94YnP_UAAAAJ:mVmsd5A6BfQC:
