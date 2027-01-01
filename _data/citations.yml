@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-12-22'
+  last_updated: '2027-01-01'
 papers:
   94YnP_UAAAAJ:-f6ydRqryjwC:
     citations: 16
@@ -34,19 +34,19 @@ papers:
     title: "Time-cost \u2018\u2018trade-off\u2019\u2019analysis for wind-induced inhabitability of tall buildings equipped with tuned mass dampers"
     year: '2020'
   94YnP_UAAAAJ:5nxA0vEk-isC:
-    citations: 29
+    citations: 30
     title: A new stochastic formulation for synthetic hurricane simulation over the North Atlantic Ocean
     year: '2019'
   94YnP_UAAAAJ:8k81kl-MbHgC:
-    citations: 60
+    citations: 61
     title: Performance-based wind engineering of tall buildings examining life-cycle downtime and multisource wind damage
     year: '2020'
   94YnP_UAAAAJ:9ZlFYXVOiuMC:
-    citations: 61
+    citations: 62
     title: "Extreme typhoon wind speed mapping for coastal region of China: Geographically weighted regression\u2013based circular subregion algorithm"
     year: '2021'
   94YnP_UAAAAJ:BqipwSGYUEgC:
-    citations: 147
+    citations: 146
     title: 'A generalized van der Pol nonlinear model of vortex-induced vibrations of bridge decks with multistability: W. Cui et al.'
     year: '2024'
   94YnP_UAAAAJ:HDshCWvjkbEC:
@@ -133,6 +133,10 @@ papers:
     citations: 22
     title: Data-based autonomously discovering method for nonlinear aerodynamic force of quasi-flat plate
     year: '2023'
+  94YnP_UAAAAJ:Tiz5es2fbqcC:
+    citations: 0
+    title: 'High-resolution and efficient reconstruction of typhoon-induced wind-wave-total water level fields in the Taiwan Strait for marine structures: COAWST and ConvLSTM approaches'
+    year: '2027'
   94YnP_UAAAAJ:ULOm3_A8WrAC:
     citations: 17
     title: Optimal structural design searching algorithm for cooling towers based on typical adverse wind load patterns
@@ -146,7 +150,7 @@ papers:
     title: Load-independent optimization of mooring layout for submerged floating tunnels based on dynamic self-stabilizing index
     year: '2027'
   94YnP_UAAAAJ:YFjsv_pBGBYC:
-    citations: 58
+    citations: 57
     title: Wind-induced buffeting vibration of long-span bridge considering geometric and aerodynamic nonlinearity based on reduced-order modeling
     year: '2023'
   94YnP_UAAAAJ:YOwf2qJgpHMC:
@@ -162,7 +166,7 @@ papers:
     title: A fast on-site measure-analyze-suppress response to control vortex-induced-vibration of a long-span bridge
     year: '2022'
   94YnP_UAAAAJ:_FxGoFyzp5QC:
-    citations: 106
+    citations: 107
     title: Exploring hurricane wind speed along US Atlantic coast in warming climate and effects on predictions of structural damage and intervention costs
     year: '2016'
   94YnP_UAAAAJ:_Qo2XoVZTnwC:
@@ -226,7 +230,7 @@ papers:
     title: Extreme wind speed prediction in mountainous area with mixed wind climates
     year: '2023'
   94YnP_UAAAAJ:j3f4tGmQtD8C:
-    citations: 33
+    citations: 35
     title: Profiles of mean wind and turbulence intensity during strong typhoon landfall
     year: '2022'
   94YnP_UAAAAJ:lSLTfruPkqcC:
@@ -254,11 +258,11 @@ papers:
     title: State-of-the-art review on typhoon wind environments and their effects on long-span bridges
     year: '2024'
   94YnP_UAAAAJ:qxL8FJ1GzNcC:
-    citations: 28
+    citations: 29
     title: Bayesian optimization of typhoon full-track simulation on the Northwestern Pacific segmented by QuadTree decomposition
     year: '2021'
   94YnP_UAAAAJ:r0BpntZqJG4C:
-    citations: 62
+    citations: 63
     title: Vibration mitigation of long-span bridges with damped outriggers
     year: '2022'
   94YnP_UAAAAJ:rO6llkc54NcC:
@@ -286,7 +290,7 @@ papers:
     title: Physics-based method for the removal of spurious resonant frequencies in high-frequency force balance tests
     year: '2016'
   94YnP_UAAAAJ:xtRiw3GOFMkC:
-    citations: 5
+    citations: 6
     title: A wind-current flume study of scour and remediation effects on dynamics of monopile offshore wind turbines during operation and typhoon-induced shutdown
     year: '2026'
   94YnP_UAAAAJ:yD5IFk8b50cC:
